@@ -1,0 +1,22 @@
+{
+  "created": "2026-07-13",
+  "public_files": [
+    "README.md",
+    "__pycache__/run_analysis.cpython-314.pyc",
+    "requirements.txt",
+    "run_analysis.py",
+    "src/lasi_fairness/__init__.py",
+    "src/lasi_fairness/__pycache__/__init__.cpython-314.pyc",
+    "src/lasi_fairness/__pycache__/fairness.cpython-314.pyc",
+    "src/lasi_fairness/__pycache__/metrics.cpython-314.pyc",
+    "src/lasi_fairness/__pycache__/modeling.cpython-314.pyc",
+    "src/lasi_fairness/__pycache__/plotting.cpython-314.pyc",
+    "src/lasi_fairness/__pycache__/preprocessing.cpython-314.pyc",
+    "src/lasi_fairness/fairness.py",
+    "src/lasi_fairness/metrics.py",
+    "src/lasi_fairness/modeling.py",
+    "src/lasi_fairness/plotting.py",
+    "src/lasi_fairness/preprocessing.py"
+  ],
+  "note": "Comments removed from code except the DATA_PATH setup note. Machine-specific render paths removed."
+}
