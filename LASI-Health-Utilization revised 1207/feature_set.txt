@@ -1,0 +1,6 @@
+86 predictors
+D: age, gender, migration, state, region, residence, religion, martial_status, caste
+S: education, working_status, occupation, salary_per_mon, pension_amount, retired, pension, hh_head_sex, water, w_time, water_time, home_ownership, public_HI, private_HI, decision_role, grandchildren, provide_FS, receive_FS, family_unable, organization_member, discrimination, benefit, living_alone, MPCE_quintile_label, hhsize
+H: hypertension_self, diabetes, cancer, chr_lung, chr_heart, stroke, bone_joint, psychiatric, hi_chole, chr_renal, incontinence, kidney, BPH, angina pectoris, pain, systol, diastol, pulse_rate, cesd1, cesd2, cesd3, cesd4, cesd6, cesd7, cesd8, cesd5, cesd9, cesd10, selfrated, vision_self, grip, aids, adl, iadl, denture, smoking, smokeless, alcohol, pa_day1, pa_minute1, pa_day2, pa_minute2, pa_vigorous, pa_moderate, activity1, activity2, food_avail, life_satisfaction, bmi, waist_circumference, sleep, cog_score
+dropped duplicates: MPCE, hh1cperc, log_hh1cperc, hh_head_female, bmi_category, hypertension, ht_clinical, depression
+dropped care-linked: influenza, pneumococcal, hepa_B, typhoid, dT, mlaria, dengue, chickungunya, tuberculosis, UTI
